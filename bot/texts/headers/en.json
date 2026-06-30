@@ -1,0 +1,523 @@
+{
+  "_comment": "UI headers and helper texts - English",
+  
+  "buttons": {
+    "home": "⌂ Home",
+    "back": "← Back",
+    "add": "⊞",
+    "edit": "✎",
+    "delete": "⊟",
+    "done": "✓",
+    "not_done": "✗",
+    "deadline": "◷",
+    "priority": "⚑",
+    "labels": "⊡",
+    "recurring": "↻",
+    "help": "?",
+    "move": "→",
+    "refresh": "↻ Refresh",
+    "ready": "Done",
+    "cancel": "✗",
+    "other_board": "▸ Other board",
+    "disable": "✕ Disable",
+    "select_task": "+ Select task"
+  },
+  
+  "nav": {
+    "back_text": "<- Back",
+    "home_text": "^ Home"
+  },
+  
+  "common": {
+    "default_task_title": "new task"
+  },
+  
+  "main": {
+    "title": "Main page",
+    "templates": {
+      "quick_add": [
+        "{title}",
+        "{intro}\n{priority}\n{deadline}\n{label}\n{path}",
+        "{default_path}"
+      ]
+    },
+    "menu": {
+      "epg": "۞ Execution graph",
+      "tasks": "⌬ View tasks",
+      "routine": "✦ Recurring tasks",
+      "investments": "◬ Investments",
+      "game": "⚗ Alchemist",
+      "quick_add": "⊞ Quick add",
+      "diary": "✎ Diary entry",
+      "notifications": "♫ Notifications",
+      "settings": "⟁ Settings"
+    },
+    "quick_add": {
+      "title": "⊞ Quick add",
+      "intro": "Write a task with macros:",
+      "priority": "+A/B/C/D — priority",
+      "deadline": "+t15.01 — deadline",
+      "label": "+xlabel — label",
+      "path": "+p{path} — path",
+      "default_path": "Default path: {path}",
+      "default_title": "new task"
+    }
+  },
+  
+  "routine": {
+    "title": "Recurring tasks",
+    "templates": {
+      "list": [
+        "{title}",
+        "{story}",
+        "{completed}\n{task_lines}"
+      ],
+      "empty": [
+        "{title}",
+        "{story}",
+        "{empty}"
+      ],
+      "edit_task": [
+        "{task_header}",
+        "{status} {title_fmt}",
+        "{deadline_line}",
+        "{priority_line}",
+        "{labels_line}",
+        "{rule_line}",
+        "{description_line}"
+      ],
+      "select_rule": [
+        "{select_rule}"
+      ],
+      "select_weekdays": [
+        "{select_weekdays}\n{selected_text}"
+      ],
+      "new_label": [
+        "{title}\n{enter}"
+      ]
+    },
+    "completed": "Completed: {completed}/{total}",
+    "empty": "List is empty.",
+    "task_title": "✦ Task",
+    "select_task": "✎ Select task",
+    "select_rule": "@ Select recurrence rule:",
+    "select_weekdays": "@ Select weekdays:",
+    "selected": "Selected: {days}",
+    "nothing_selected": "Nothing selected",
+    "task_header": "* Task",
+    "deadline_label": "Deadline: {deadline}",
+    "labels_label": "Labels: {labels}",
+    "rules": {
+      "daily": "daily",
+      "weekly": "weekly",
+      "monthly": "monthly",
+      "weekdays": "by days",
+      "interval": "interval",
+      "remove": "remove"
+    },
+    "select_interval": "@ Select interval in days:",
+    "select_interval_hint": "Or enter number of days",
+    "interval_days": "every {days} days",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "new_column": "New column",
+    "enter_column_name": "Enter name:",
+    "no_tasks": "No tasks. Press + to add.",
+    "edit_column_hint": "Enter new name or press - to delete"
+  },
+
+  "tasks": {
+    "templates": {
+      "all_tasks": [
+        "{title}",
+        "{task_blocks}"
+      ],
+      "board_tasks": [
+        "{header}",
+        "{filter_line}",
+        "{task_lines}"
+      ],
+      "task_detail": [
+        "{title}\n{status} {title_fmt}",
+        "{deadline_line}\n{priority_line}\n{labels_line}\n{recurring_line}\n{description_line}"
+      ],
+      "move": [
+        "{title}\n{context}\n{select}"
+      ],
+      "help": [
+        "{title}",
+        "{intro}\n{priority}\n{deadline_date}\n{deadline_time}\n{label}\n{complete}\n{description}",
+        "{example_title}\n{example}"
+      ],
+      "edit_select": [
+        "{title}\n{hint}"
+      ],
+      "add_select": [
+        "{title}\n{select}"
+      ],
+      "new_label": [
+        "{title}\n{enter}"
+      ],
+      "select_labels": [
+        "{title}"
+      ],
+      "edit_input": [
+        "{title}\n{current}\n{enter}"
+      ],
+      "view": [
+        "{project}\n{board}\n{column}",
+        "{task_lines}"
+      ]
+    },
+    "all_tasks": "All tasks",
+    "task_title": "Task",
+    "no_tasks": "No tasks.",
+    "add_task": "Add task",
+    "select_column": "Select column:",
+    "edit_task": "Edit task",
+    "enter_new_title": "Enter new title:",
+    "current_title": "Current: {title}",
+    "click_toggle": "Click on a task to toggle status",
+    "click_edit": "Or select ✎ to edit title:",
+    "number_toggle": "Number — toggle, ✎N — edit",
+    "deadline_label": "Deadline: {deadline}",
+    "labels_label": "Labels: {labels}",
+    "filter_label": "Filter: {filter}",
+    "new_label": {
+      "title": "New label:",
+      "enter": "Enter name:"
+    },
+    "select_labels": "Select labels:",
+    "select_date": "Select date",
+    "show_all": "Show all tasks",
+    "move": {
+      "title": "→ Move",
+      "select_column": "Select column:",
+      "select_project": "Select project:",
+      "select_board": "Select board:",
+      "project": "Project: {name}",
+      "board": "Board: {name}",
+      "column": "Column: {name}"
+    },
+    "filters": {
+      "3d": "3d",
+      "week": "wk",
+      "month": "mo",
+      "year": "yr",
+      "all": "all"
+    },
+    "filter_labels": {
+      "3d": "3 days",
+      "week": "week",
+      "month": "month",
+      "year": "year"
+    }
+  },
+  
+  "priority": {
+    "title": "⚑ Select priority"
+  },
+  
+  "labels": {
+    "title": "⬚ Select labels:",
+    "add_new": "⊞ New label:",
+    "enter_name": "Enter name:"
+  },
+  
+  "deadline": {
+    "select_date": "Select date",
+    "select_month": "Select month",
+    "select_time": "Select time:",
+    "no_time": "none"
+  },
+  
+  "recurring": {
+    "title": "↻ Task recurrence:",
+    "select_rule": "Select rule:"
+  },
+  
+  "help": {
+    "templates": {
+      "main": [
+        "{title}",
+        "{intro}\n{priority}\n{deadline_date}\n{deadline_time}\n{label}\n{complete}\n{description}",
+        "{example_title}\n{example}"
+      ]
+    },
+    "title": "? Quick edit",
+    "intro": "Write text with macros:",
+    "priority": "+A/B/C/D — priority",
+    "deadline_date": "+t15.01 — deadline (date)",
+    "deadline_time": "+t15.01,14:00 — deadline (date+time)",
+    "label": "+xlabel — add label",
+    "complete": "+o — mark as completed",
+    "description": "+d text — description",
+    "example_title": "Example:",
+    "example": "Buy milk +A +t20.01 +xshopping"
+  },
+  
+  "epg": {
+    "templates": {
+      "menu": [
+        "{title}",
+        "{story}",
+        "{month_desc}\n{year_desc}"
+      ],
+      "month_caption": [
+        "{month_year}\n{completed}"
+      ],
+      "year_caption": [
+        "{year_label}\n{completed}\n{days_count}"
+      ]
+    },
+    "title": "Execution graph",
+    "select_format": "Select format:",
+    "month_option": "○ Current month",
+    "year_option": "● Full year",
+    "month_desc": "○ Month — current month calendar",
+    "year_desc": "● Year — compact yearly graph",
+    "month_graph": "○ Monthly graph",
+    "year_graph": "● Yearly graph",
+    "completed": "✓ {completed}/{total} ({percent}%)",
+    "completed_simple": "Completed: {completed}/{total} ({percent}%)",
+    "days_count": "Days: {count}",
+    "year_label": "Year {year}",
+    "error": "Error: {error}",
+    "generation_failed": "Failed to generate",
+    "retry": "↻ Try again"
+  },
+  
+  "pinned": {
+    "title": "⧗ Today's tasks",
+    "empty": "⧗ No tasks for today"
+  },
+  
+  "settings": {
+    "templates": {
+      "main": [
+        "{story}",
+        "{style_label}\n{language_label}\n{background_label}\n{width_label}\n{decoration_label}\n{header_label}\n{wake_time_label}"
+      ],
+      "wake_time": [
+        "{title}",
+        "{current}\n{hint}"
+      ],
+      "storytale": [
+        "{story}",
+        "{current}"
+      ],
+      "language": [
+        "{story}",
+        "{current}"
+      ],
+      "imgpack": [
+        "{select_imgpack}",
+        "{current}"
+      ],
+      "table_width": [
+        "{current_width}",
+        "{width_range}"
+      ],
+      "decoration": [
+        "{current_art}",
+        "{current_decoration}"
+      ],
+      "header": [
+        "{header_text}",
+        "{text_label}\n{font_label}"
+      ],
+      "header_text": [
+        "{current}",
+        "{enter_text}"
+      ],
+      "header_font": [
+        "{select_font}\n{header_text}",
+        "{current}"
+      ]
+    },
+    "title": "⟁ Settings",
+    "storytale": "✦ Narrative style",
+    "language": "◈ Interface language",
+    "backgrounds": "▣ Backgrounds",
+    "table_width": "▤ Table width",
+    "decoration": "✧ Decoration",
+    "header": "✎ Header",
+    "disable_bot": "✕ Disable bot",
+    "select_storytale": "Select style:",
+    "select_language": "Select language:",
+    "select_imgpack": "Select background pack for messages",
+    "current": "Current: {value}",
+    "current_width": "Current: {value}",
+    "width_range": "Range: 20-50",
+    "current_decoration": "Current: {value}",
+    "decoration_off": "off",
+    "labels": {
+      "style": "Style: {value}",
+      "language": "Language: {value}",
+      "background": "Background: {value}",
+      "width": "Width: {value}",
+      "decoration": "Decor: {value}",
+      "header": "Header: {value}"
+    },
+    "header_settings": {
+      "change_text": "✎ Change text",
+      "change_font": "◈ Change font",
+      "text_label": "Text: {value}",
+      "font_label": "Font: {value}",
+      "enter_new_text": "Enter new text:",
+      "select_font": "Change font"
+    },
+    "wake_time": "⏰ Wake time",
+    "wake_time_current": "Current: {value}",
+    "wake_time_hint": "Enter time in HH:MM format (e.g. 07:00):",
+    "wake_time_label": "Wake time: {value}"
+  },
+  
+  "game": {
+    "title": "⚗ Alchemist",
+    "menu": {
+      "map": "🗺 Map",
+      "inventory": "🎒 Inventory",
+      "craft": "⚗ Craft",
+      "shop": "🏪 Shop",
+      "stats": "📊 Stats"
+    },
+    "stats": {
+      "title": "📊 Statistics",
+      "position": "Position: ({x}, {y})",
+      "coins": "Coins: {coins}",
+      "mana": "Mana: {mana}/{max_mana}",
+      "moves": "Moves today: {moves}/{max_moves}",
+      "discoveries": "Elements discovered: {count}"
+    },
+    "map": {
+      "title": "🗺 World Map",
+      "current_tile": "Current tile: {element}",
+      "empty_tile": "empty",
+      "collect": "⬇ Collect",
+      "move_hint": "Press arrow to move"
+    },
+    "inventory": {
+      "title": "🎒 Inventory",
+      "empty": "Inventory is empty",
+      "item": "{icon} {name}: {qty}"
+    },
+    "craft": {
+      "title": "⚗ Crafting",
+      "select_first": "Select first element:",
+      "select_second": "Select second element:",
+      "select_third": "Select third (optional):",
+      "result": "Result: {element}",
+      "not_enough_mana": "Not enough mana!",
+      "unknown_recipe": "Unknown recipe",
+      "success": "Created: {element}!",
+      "skip_third": "⏭ Skip",
+      "craft_btn": "⚗ Create"
+    },
+    "shop": {
+      "title": "🏪 Shop",
+      "sell": "💰 Sell",
+      "buy": "🛒 Buy",
+      "mana_upgrade": "⬆ Max mana +10",
+      "mana_refill": "💧 Refill mana",
+      "price": "Price: {price}",
+      "sold": "Sold for {coins} coins"
+    },
+    "elements": {
+      "water": "💧 Water",
+      "fire": "🔥 Fire",
+      "earth": "🌍 Earth",
+      "air": "💨 Air",
+      "electricity": "⚡ Electricity",
+      "steam": "♨ Steam",
+      "mud": "🟤 Mud",
+      "dust": "🌫 Dust",
+      "lava": "🌋 Lava",
+      "lightning": "🌩 Lightning",
+      "plasma": "✴ Plasma",
+      "ice": "🧊 Ice",
+      "metal": "⚙ Metal",
+      "glass": "🔮 Glass",
+      "energy": "✨ Energy"
+    },
+    "no_moves": "No moves! Complete tasks to earn moves.",
+    "move_earned": "⚗ +1 move for completing a task!",
+    "mana_restored": "Mana restored!"
+  },
+  
+  "db": {
+    "routine_reason": "routine: {count} x {penalty}",
+    "planned_reason": "planned: {count} x {penalty}",
+    "pay_reason": "payment"
+  },
+  
+  "invest": {
+    "templates": {
+      "main": [
+        "{title}\n{debt_status}\n{today_calc}",
+        "{routine_status}\n{routine_penalty_line}\n{routine_per_task_line}",
+        "{planned_status}\n{planned_penalty_line}\n{planned_per_task_line}",
+        "{total_line}\n{expected_line}"
+      ],
+      "history": [
+        "{title}\n{entries}"
+      ],
+      "history_entry": [
+        "{date}: {sign}{amount}\n{reason}\n{debt_label}: {balance}"
+      ],
+      "settings": [
+        "{title}\n{select_text}"
+      ],
+      "pay_debt": [
+        "{title}\n{current_debt}\n{enter_text}"
+      ],
+      "set_penalty": [
+        "{title}\n{current_value}\n{enter_text}"
+      ]
+    },
+    "title": "Investments",
+    "current_debt": "Current debt: {amount}",
+    "debt_clear": "Debt: 0 — clear!",
+    "today_calc": "Today's calculation",
+    "routine_not_done": "Routine incomplete: {count} tasks",
+    "routine_done": "Routine: all done",
+    "planned_not_done": "Plan incomplete: {count} tasks",
+    "planned_done": "Plan: all done",
+    "penalty": "Penalty: +{amount}",
+    "penalty_per_task": "{amount} per task",
+    "debt_growth": "Debt growth: +{amount}",
+    "expected_debt": "Expected debt: {amount}",
+    "no_penalties_today": "No penalties today!",
+    "debt_stays": "Debt remains: {amount}",
+    "debt_label": "Debt",
+    "history_title": "Transaction history",
+    "history_empty": "History is empty",
+    "settings_title": "Settings",
+    "settings_select": "Select parameter to change:",
+    "routine_penalty_title": "Routine penalty",
+    "planned_penalty_title": "Planned penalty",
+    "current_value": "Current value: {value}",
+    "enter_routine_penalty": "Enter new penalty amount for each incomplete routine task:",
+    "enter_planned_penalty": "Enter new penalty amount for each incomplete planned task:",
+    "pay_debt_title": "Pay off debt",
+    "enter_pay_amount": "Enter amount to pay:",
+    "pay_reason": "payment",
+    "buttons": {
+      "pay_debt": "❖ Pay debt",
+      "history": "۞ History",
+      "settings": "⟁ Settings",
+      "routine_penalty": "✦ Routine penalty: {value}",
+      "planned_penalty": "⬡ Planned penalty: {value}"
+    }
+  },
+  
+  "calendar": {
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "months_short": ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "no_time": "none"
+  },
+  
+  "months": [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_comment": "Background image mapping - short unique names for each screen",
+  "_format": "key: filename (without extension, supports .png/.jpg)",
+  
+  "main": "home",
+  "main_greeting": "home",
+  
+  "routine_list": "routine",
+  "routine_empty": "routine",
+  "routine_edit": "routine",
+  "routine_rule": "routine",
+  
+  "tasks_projects": "projects",
+  "tasks_boards": "projects", 
+  "tasks_columns": "projects",
+  "tasks_list": "projects",
+  "tasks_empty": "projects",
+  "tasks_detail": "projects",
+  "tasks_priority": "projects",
+  "tasks_labels": "projects",
+  "tasks_deadline": "projects",
+  "tasks_recurring": "projects",
+  "tasks_help": "projects",
+  
+  "epg_menu": "epg",
+  "epg_month": "epg",
+  "epg_year": "epg",
+  
+  "settings_main": "settings",
+  "settings_storytale": "settings",
+  "settings_language": "settings",
+  "settings_images": "settings",
+  
+  "pinned": "today",
+  
+  "error": "error",
+  "loading": "loading"
+}

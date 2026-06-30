@@ -1,0 +1,68 @@
+body {
+    font-family: "Comic Sans MS", "Comic Sans";
+    margin: 0;
+    padding: 0;
+    background-color: #181825;
+    color: #cdd6f4;
+}
+
+header {
+    text-align: center;
+    background-color: #1e1e2e;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    padding: 0.1em 0;
+    margin: 0;
+    width: 100%;
+}
+
+.grid-container {
+    display: grid;
+    width:920px;
+    grid-template-columns: 80px 100px 100px 100px 100px 100px 100px 100px;
+    /* Адаптивный размер столбцов */
+    gap: 20px;
+    /* Расстояние между элементами grid */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* Центрирование */
+}
+
+.grid-item {
+    background-color: #1e1e2e;
+    border-radius: 5px;
+    overflow: hidden;
+    /* Обрезка изображения если оно выходит за рамки */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* transition: transform 0.3s ease-in-out; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-item img {
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+.image-text{
+    font-size: 100px;
+    position: absolute;
+    
+    opacity: 0.9;
+    color: #b4befe;
+    text-shadow: 0 0 6px #181825;
+}
+
+.grid-item:hover {
+    transform: scale(1.03);
+}
+
+.text-item p {
+    /* padding: 10px; */
+    /* margin: 0; */
+    font-size: 1.5em;
+}

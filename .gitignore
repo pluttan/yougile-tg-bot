@@ -1,0 +1,43 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Telethon sessions
+*.session
+*.session-journal
+
+# Node.js
+node_modules/
+
+# Database
+bot.db
+bot/bot.db
+
+# Claude Code local
+.claude/
+
+# Legacy snapshots (archived code not meant for repo)
+_legacy/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

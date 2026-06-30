@@ -1,0 +1,89 @@
+{
+  "_comment": "Storytale texts - narrative/atmospheric texts for each screen (English)",
+  "_character": "gnome - New Year's gnome, keeper of tasks",
+  
+  "main": {
+    "greeting": [
+      "Greetings, kind wanderer!",
+      "What brings you to this corner of New Year's dreams, promises, and unfulfilled wishes?",
+      "Or perhaps you wish to boast of your achievements?",
+      "Either way, sit down, take your time. Choose what troubles you most..."
+    ]
+  },
+  
+  "routine": {
+    "list": [
+      "Ah, daily rituals!",
+      "Small steps that lead to big changes.",
+      "Each checkmark is a victory over chaos."
+    ],
+    "empty": [
+      "Silence... Not a single recurring task.",
+      "Perhaps it's time to start a good habit?"
+    ],
+    "edit": [
+      "So then, editing a ritual...",
+      "Name it wisely, and it will become part of your life."
+    ]
+  },
+  
+  "tasks": {
+    "projects": [
+      "Here they are, your projects — islands in a sea of tasks.",
+      "Choose where we head today?"
+    ],
+    "boards": [
+      "Project boards... Each one — a separate story.",
+      "Which one shall we open?"
+    ],
+    "columns": [
+      "Columns lined up like soldiers.",
+      "Which one shall we peek into?"
+    ],
+    "task_detail": [
+      "Here it is, the task in all its glory.",
+      "What shall we do with it?"
+    ],
+    "empty": [
+      "Empty... Like a winter field under snow.",
+      "Add a task, let work begin here!"
+    ]
+  },
+  
+  "epg": {
+    "menu": [
+      "Execution graph — a mirror of your productivity.",
+      "What do you wish to see?"
+    ],
+    "month": [
+      "A month at a glance!",
+      "Green days are victories, red ones are lessons."
+    ],
+    "year": [
+      "A whole year! What a journey you've made...",
+      "Each dot is a day of your life."
+    ]
+  },
+  
+  "settings": {
+    "main": [
+      "Bot settings... Delicate magic.",
+      "Here you can change how I speak to you."
+    ],
+    "storytale_select": [
+      "Choose who will be your guide.",
+      "Each character speaks differently..."
+    ],
+    "language_select": [
+      "Interface language...",
+      "Which tongue suits you best?"
+    ]
+  },
+  
+  "help": {
+    "macros": [
+      "Shh... Now I'll reveal the secrets of quick input.",
+      "These spells will save your time!"
+    ]
+  }
+}

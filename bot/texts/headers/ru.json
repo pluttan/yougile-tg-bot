@@ -1,0 +1,523 @@
+{
+  "_comment": "UI headers and helper texts - Russian",
+  
+  "buttons": {
+    "home": "⌂ Домой",
+    "back": "← Назад",
+    "add": "⊞",
+    "edit": "✎",
+    "delete": "⊟",
+    "done": "✓",
+    "not_done": "✗",
+    "deadline": "◷",
+    "priority": "⚑",
+    "labels": "⊡",
+    "recurring": "↻",
+    "help": "?",
+    "move": "→",
+    "refresh": "↻ Обновить",
+    "ready": "Готово",
+    "cancel": "✗",
+    "other_board": "▸ Другая доска",
+    "disable": "✕ Отключить",
+    "select_task": "+ Выбери задачу"
+  },
+  
+  "nav": {
+    "back_text": "<- Назад",
+    "home_text": "^ Домой"
+  },
+  
+  "common": {
+    "default_task_title": "новая задача"
+  },
+  
+  "main": {
+    "title": "Главная страница",
+    "templates": {
+      "quick_add": [
+        "{title}",
+        "{intro}\n{priority}\n{deadline}\n{label}\n{path}",
+        "{default_path}"
+      ]
+    },
+    "menu": {
+      "epg": "۞ График выполнений",
+      "tasks": "⌬ Все задачи",
+      "routine": "✦ Рутина",
+      "investments": "◬ Инвестиции",
+      "game": "⚗ Алхимия",
+      "quick_add": "⊕ Новая задача",
+      "diary": "✎ Запись в дневник",
+      "notifications": "♫ Уведомления",
+      "settings": "⟁ Настройки"
+    },
+    "quick_add": {
+      "title": "⊞ Быстрое добавление",
+      "intro": "Напиши задачу с макросами:",
+      "priority": "+A/B/C/D — приоритет",
+      "deadline": "+t15.01 — дедлайн",
+      "label": "+xметка — метка",
+      "path": "+p{path} — путь",
+      "default_path": "Путь по умолчанию: {path}",
+      "default_title": "новая задача"
+    }
+  },
+  
+  "routine": {
+    "title": "Повторяющиеся задачи",
+    "templates": {
+      "list": [
+        "{title}",
+        "{story}",
+        "{completed}\n{task_lines}"
+      ],
+      "empty": [
+        "{title}",
+        "{story}",
+        "{empty}"
+      ],
+      "edit_task": [
+        "{task_header}",
+        "{status} {title_fmt}",
+        "{deadline_line}",
+        "{priority_line}",
+        "{labels_line}",
+        "{rule_line}",
+        "{description_line}"
+      ],
+      "select_rule": [
+        "{select_rule}"
+      ],
+      "select_weekdays": [
+        "{select_weekdays}\n{selected_text}"
+      ],
+      "new_label": [
+        "{title}\n{enter}"
+      ]
+    },
+    "completed": "Выполнено: {completed}/{total}",
+    "empty": "Список пуст.",
+    "task_title": "✦ Задача",
+    "select_task": "✎ Выбери задачу",
+    "select_rule": "@ Выбери правило повторения:",
+    "select_weekdays": "@ Выбери дни недели:",
+    "selected": "Выбрано: {days}",
+    "nothing_selected": "Ничего не выбрано",
+    "task_header": "* Задача",
+    "deadline_label": "Дедлайн: {deadline}",
+    "labels_label": "Метки: {labels}",
+    "rules": {
+      "daily": "ежедневно",
+      "weekly": "еженедельно",
+      "monthly": "ежемесячно",
+      "weekdays": "по дням",
+      "interval": "интервал",
+      "remove": "убрать"
+    },
+    "select_interval": "@ Выбери интервал в днях:",
+    "select_interval_hint": "Или введи число дней",
+    "interval_days": "каждые {days} дн.",
+    "weekdays": ["пн", "вт", "ср", "чт", "пт", "сб", "вс"],
+    "new_column": "Новая колонка",
+    "enter_column_name": "Введите название:",
+    "no_tasks": "Нет задач. Нажми + чтобы добавить.",
+    "edit_column_hint": "Введите новое название или нажмите - для удаления"
+  },
+  
+  "tasks": {
+    "templates": {
+      "all_tasks": [
+        "{title}",
+        "{task_blocks}"
+      ],
+      "board_tasks": [
+        "{header}",
+        "{filter_line}",
+        "{task_lines}"
+      ],
+      "task_detail": [
+        "{title}\n{status} {title_fmt}",
+        "{deadline_line}\n{priority_line}\n{labels_line}\n{recurring_line}\n{description_line}"
+      ],
+      "move": [
+        "{title}\n{context}\n{select}"
+      ],
+      "help": [
+        "{title}",
+        "{intro}\n{priority}\n{deadline_date}\n{deadline_time}\n{label}\n{complete}\n{description}",
+        "{example_title}\n{example}"
+      ],
+      "edit_select": [
+        "{title}\n{hint}"
+      ],
+      "add_select": [
+        "{title}\n{select}"
+      ],
+      "new_label": [
+        "{title}\n{enter}"
+      ],
+      "select_labels": [
+        "{title}"
+      ],
+      "edit_input": [
+        "{title}\n{current}\n{enter}"
+      ],
+      "view": [
+        "{project}\n{board}\n{column}",
+        "{task_lines}"
+      ]
+    },
+    "all_tasks": "Все задачи",
+    "task_title": "Задача",
+    "no_tasks": "Задач нет.",
+    "add_task": "Добавить задачу",
+    "select_column": "Выбери колонку:",
+    "edit_task": "Изменить задачу",
+    "enter_new_title": "Напиши новое название:",
+    "current_title": "Текущее: {title}",
+    "click_toggle": "Нажми на задачу чтобы переключить статус",
+    "click_edit": "Или выбери ✎ для изменения названия:",
+    "number_toggle": "Номер — toggle, ✎N — изменить",
+    "deadline_label": "Дедлайн: {deadline}",
+    "labels_label": "Метки: {labels}",
+    "filter_label": "Фильтр: {filter}",
+    "new_label": {
+      "title": "Новая метка:",
+      "enter": "Напиши название:"
+    },
+    "select_labels": "Выбери метки:",
+    "select_date": "Выбери дату",
+    "show_all": "Вывести все таски",
+    "move": {
+      "title": "→ Переместить",
+      "select_column": "Выбери колонку:",
+      "select_project": "Выбери проект:",
+      "select_board": "Выбери доску:",
+      "project": "Проект: {name}",
+      "board": "Доска: {name}",
+      "column": "Колонка: {name}"
+    },
+    "filters": {
+      "3d": "3д",
+      "week": "нед",
+      "month": "мес",
+      "year": "год",
+      "all": "все"
+    },
+    "filter_labels": {
+      "3d": "3 дня",
+      "week": "неделя",
+      "month": "месяц",
+      "year": "год"
+    }
+  },
+  
+  "priority": {
+    "title": "⚑ Выбери приоритет"
+  },
+  
+  "labels": {
+    "title": "⬚ Выбери метки:",
+    "add_new": "⊞ Новая метка:",
+    "enter_name": "Напиши название:"
+  },
+  
+  "deadline": {
+    "select_date": "Выбери дату",
+    "select_month": "Выбери месяц",
+    "select_time": "Выбери время:",
+    "no_time": "без"
+  },
+  
+  "recurring": {
+    "title": "↻ Повторение задачи:",
+    "select_rule": "Выбери правило:"
+  },
+  
+  "help": {
+    "templates": {
+      "main": [
+        "{title}",
+        "{intro}\n{priority}\n{deadline_date}\n{deadline_time}\n{label}\n{complete}\n{description}",
+        "{example_title}\n{example}"
+      ]
+    },
+    "title": "? Быстрое редактирование",
+    "intro": "Напиши текст с макросами:",
+    "priority": "+A/B/C/D — приоритет",
+    "deadline_date": "+t15.01 — дедлайн (дата)",
+    "deadline_time": "+t15.01,14:00 — дедлайн (дата+время)",
+    "label": "+xметка — добавить метку",
+    "complete": "+o — отметить выполненной",
+    "description": "+d текст — описание",
+    "example_title": "Пример:",
+    "example": "Купить молоко +A +t20.01 +xпокупки"
+  },
+  
+  "epg": {
+    "templates": {
+      "menu": [
+        "{title}",
+        "{story}",
+        "{month_desc}\n{year_desc}"
+      ],
+      "month_caption": [
+        "{month_year}\n{completed}"
+      ],
+      "year_caption": [
+        "{year_label}\n{completed}\n{days_count}"
+      ]
+    },
+    "title": "График выполнений",
+    "select_format": "Выбери формат:",
+    "month_option": "○ Текущий месяц",
+    "year_option": "● Весь год",
+    "month_desc": "○ Месяц — календарь текущего месяца",
+    "year_desc": "● Год — компактный график за год",
+    "month_graph": "○ Месячный график",
+    "year_graph": "● Годовой график",
+    "completed": "✓ {completed}/{total} ({percent}%)",
+    "completed_simple": "Выполнено: {completed}/{total} ({percent}%)",
+    "days_count": "Дней: {count}",
+    "year_label": "{year} год",
+    "error": "Ошибка: {error}",
+    "generation_failed": "Не удалось сгенерировать",
+    "retry": "↻ Попробовать снова"
+  },
+  
+  "pinned": {
+    "title": "⧗ Задачи на сегодня",
+    "empty": "⧗ Сегодня задач нет"
+  },
+  
+  "settings": {
+    "templates": {
+      "main": [
+        "{story}",
+        "{style_label}\n{language_label}\n{background_label}\n{width_label}\n{decoration_label}\n{header_label}\n{wake_time_label}"
+      ],
+      "wake_time": [
+        "{title}",
+        "{current}\n{hint}"
+      ],
+      "storytale": [
+        "{story}",
+        "{current}"
+      ],
+      "language": [
+        "{story}",
+        "{current}"
+      ],
+      "imgpack": [
+        "{select_imgpack}",
+        "{current}"
+      ],
+      "table_width": [
+        "{current_width}",
+        "{width_range}"
+      ],
+      "decoration": [
+        "{current_art}",
+        "{current_decoration}"
+      ],
+      "header": [
+        "{header_text}",
+        "{text_label}\n{font_label}"
+      ],
+      "header_text": [
+        "{current}",
+        "{enter_text}"
+      ],
+      "header_font": [
+        "{select_font}\n{header_text}",
+        "{current}"
+      ]
+    },
+    "title": "⟁ Настройки",
+    "storytale": "✦ Стиль повествования",
+    "language": "◈ Язык интерфейса",
+    "backgrounds": "▣ Фоны",
+    "table_width": "▤ Ширина таблицы",
+    "decoration": "✧ Декорация",
+    "header": "✎ Заголовок",
+    "disable_bot": "✕ Отключить бота",
+    "select_storytale": "Выбери стиль:",
+    "select_language": "Выбери язык:",
+    "select_imgpack": "Выбери пак фонов для сообщений",
+    "current": "Текущий: {value}",
+    "current_width": "Текущая: {value}",
+    "width_range": "Диапазон: 20-50",
+    "current_decoration": "Текущая: {value}",
+    "decoration_off": "выкл",
+    "labels": {
+      "style": "Стиль: {value}",
+      "language": "Язык: {value}",
+      "background": "Фон: {value}",
+      "width": "Ширина: {value}",
+      "decoration": "Декор: {value}",
+      "header": "Заголовок: {value}"
+    },
+    "header_settings": {
+      "change_text": "✎ Изменить текст",
+      "change_font": "◈ Изменить шрифт",
+      "text_label": "Текст: {value}",
+      "font_label": "Шрифт: {value}",
+      "enter_new_text": "Напиши новый текст:",
+      "select_font": "Изменить шрифт"
+    },
+    "wake_time": "⏰ Время пробуждения",
+    "wake_time_current": "Текущее: {value}",
+    "wake_time_hint": "Введи время в формате ЧЧ:ММ (например 07:00):",
+    "wake_time_label": "Пробуждение: {value}"
+  },
+  
+  "game": {
+    "title": "⚗ Алхимик",
+    "menu": {
+      "map": "🗺 Карта",
+      "inventory": "🎒 Инвентарь",
+      "craft": "⚗ Крафт",
+      "shop": "🏪 Магазин",
+      "stats": "📊 Статистика"
+    },
+    "stats": {
+      "title": "📊 Статистика",
+      "position": "Позиция: ({x}, {y})",
+      "coins": "Монеты: {coins}",
+      "mana": "Мана: {mana}/{max_mana}",
+      "moves": "Ходов сегодня: {moves}/{max_moves}",
+      "discoveries": "Открыто элементов: {count}"
+    },
+    "map": {
+      "title": "🗺 Карта мира",
+      "current_tile": "Текущая клетка: {element}",
+      "empty_tile": "пусто",
+      "collect": "⬇ Собрать",
+      "move_hint": "Нажми стрелку чтобы переместиться"
+    },
+    "inventory": {
+      "title": "🎒 Инвентарь",
+      "empty": "Инвентарь пуст",
+      "item": "{icon} {name}: {qty}"
+    },
+    "craft": {
+      "title": "⚗ Крафт",
+      "select_first": "Выбери первый элемент:",
+      "select_second": "Выбери второй элемент:",
+      "select_third": "Выбери третий (опционально):",
+      "result": "Результат: {element}",
+      "not_enough_mana": "Недостаточно маны!",
+      "unknown_recipe": "Неизвестный рецепт",
+      "success": "Получено: {element}!",
+      "skip_third": "⏭ Пропустить",
+      "craft_btn": "⚗ Создать"
+    },
+    "shop": {
+      "title": "🏪 Магазин",
+      "sell": "💰 Продать",
+      "buy": "🛒 Купить",
+      "mana_upgrade": "⬆ Макс. мана +10",
+      "mana_refill": "💧 Восстановить ману",
+      "price": "Цена: {price}",
+      "sold": "Продано за {coins} монет"
+    },
+    "elements": {
+      "water": "💧 Вода",
+      "fire": "🔥 Огонь",
+      "earth": "🌍 Земля",
+      "air": "💨 Воздух",
+      "electricity": "⚡ Электричество",
+      "steam": "♨ Пар",
+      "mud": "🟤 Грязь",
+      "dust": "🌫 Пыль",
+      "lava": "🌋 Лава",
+      "lightning": "🌩 Молния",
+      "plasma": "✴ Плазма",
+      "ice": "🧊 Лёд",
+      "metal": "⚙ Металл",
+      "glass": "🔮 Стекло",
+      "energy": "✨ Энергия"
+    },
+    "no_moves": "Нет ходов! Выполни задачи чтобы получить ходы.",
+    "move_earned": "⚗ +1 ход за выполненную задачу!",
+    "mana_restored": "Мана восстановлена!"
+  },
+  
+  "db": {
+    "routine_reason": "рутина: {count} x {penalty}",
+    "planned_reason": "план: {count} x {penalty}",
+    "pay_reason": "погашение"
+  },
+  
+  "invest": {
+    "templates": {
+      "main": [
+        "{title}\n{debt_status}\n{today_calc}",
+        "{routine_status}\n{routine_penalty_line}\n{routine_per_task_line}",
+        "{planned_status}\n{planned_penalty_line}\n{planned_per_task_line}",
+        "{total_line}\n{expected_line}"
+      ],
+      "history": [
+        "{title}\n{entries}"
+      ],
+      "history_entry": [
+        "{date}: {sign}{amount}\n{reason}\n{debt_label}: {balance}"
+      ],
+      "settings": [
+        "{title}\n{select_text}"
+      ],
+      "pay_debt": [
+        "{title}\n{current_debt}\n{enter_text}"
+      ],
+      "set_penalty": [
+        "{title}\n{current_value}\n{enter_text}"
+      ]
+    },
+    "title": "Инвестиции",
+    "current_debt": "Текущий долг: {amount}",
+    "debt_clear": "Долг: 0 — чисто!",
+    "today_calc": "Расчёт на сегодня",
+    "routine_not_done": "Рутина не выполнена: {count} шт.",
+    "routine_done": "Рутина: все выполнено",
+    "planned_not_done": "План не выполнен: {count} шт.",
+    "planned_done": "План: все выполнено",
+    "penalty": "Штраф: +{amount}",
+    "penalty_per_task": "по {amount} за задачу",
+    "debt_growth": "Прирост долга: +{amount}",
+    "expected_debt": "Ожидаемый долг: {amount}",
+    "no_penalties_today": "Сегодня без штрафов!",
+    "debt_stays": "Долг останется: {amount}",
+    "debt_label": "Долг",
+    "history_title": "История операций",
+    "history_empty": "История пуста",
+    "settings_title": "Настройки",
+    "settings_select": "Выбери параметр для изменения:",
+    "routine_penalty_title": "Штраф за рутину",
+    "planned_penalty_title": "Штраф за план",
+    "current_value": "Текущее значение: {value}",
+    "enter_routine_penalty": "Введи новую сумму штрафа за каждую невыполненную рутинную задачу:",
+    "enter_planned_penalty": "Введи новую сумму штрафа за каждую невыполненную запланированную задачу:",
+    "pay_debt_title": "Погашение долга",
+    "enter_pay_amount": "Введи сумму для погашения:",
+    "pay_reason": "погашение",
+    "buttons": {
+      "pay_debt": "❖ Погасить долг",
+      "history": "۞ История",
+      "settings": "⟁ Настройки",
+      "routine_penalty": "✦ Штраф за рутину: {value}",
+      "planned_penalty": "⬡ Штраф за план: {value}"
+    }
+  },
+  
+  "calendar": {
+    "weekdays": ["пн", "вт", "ср", "чт", "пт", "сб", "вс"],
+    "months_short": ["", "янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"],
+    "no_time": "без"
+  },
+  
+  "months": [
+    "Январь", "Февраль", "Март", "Апрель", "Май", "Июнь",
+    "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"
+  ]
+}
